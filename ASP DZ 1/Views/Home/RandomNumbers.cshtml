@@ -1,0 +1,34 @@
+@{
+    ViewData["Title"] = "Random Numbers";
+}
+
+<div class="container mt-5">
+    <h1>@ViewData["Title"]</h1>
+    <div class="mt-4">
+        
+        <table class="table table-striped">
+            
+            
+                @foreach (int num in ViewBag.Numbers)
+                {
+                    <tr>
+                        <td>@num</td>
+                        <td>
+                            @if (num > 25)
+                            {
+                                <span class="badge bg-success">велике число</span>
+                            }
+                            else
+                            {
+                                <span class="badge bg-warning">маленьке число</span>
+                            }
+                        </td>
+                    </tr>
+                }
+            
+        </table>
+        
+        
+        
+    </div>
+</div>
